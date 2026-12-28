@@ -2,7 +2,7 @@
 import Base from '@/layouts/Base.astro';
 import WritingListItem from '@/components/WritingListItem.astro';
 import { getCollection } from 'astro:content';
-import { SITE_DESCRIPTION, SITE_NAME } from '@/lib/site';
+import { SITE_DESCRIPTION, SITE_NAME, SITE_TITLE } from '@/lib/site';
 import type { ProfileData, SocialEntry } from '@/types';
 
 const profileEntry = (await getCollection('profile'))[0];
@@ -39,7 +39,7 @@ const uniqueCompanies = careerAll.filter((c) => {
 });
 
 const avatar = profile?.image ?? '/avatar.svg';
-const title = SITE_NAME;
+const title = SITE_TITLE;
 const taglineParagraphs = (profile?.tagline ?? '')
   .split(/\n+/)
   .map((p) => p.trim())

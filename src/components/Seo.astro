@@ -1,5 +1,5 @@
 ---
-import { SITE_NAME, SITE_TITLE, SITE_URL, DEFAULT_OG_IMAGE } from '@/lib/site';
+import { SITE_NAME, SITE_TITLE, SITE_URL, DEFAULT_OG_IMAGE, SITE_DESCRIPTION, TWITTER_HANDLE, SAME_AS, SITE_KEYWORDS } from '@/lib/site';
 
 interface Props {
   title?: string;
@@ -9,38 +9,99 @@ interface Props {
   type?: 'website' | 'article';
   publishedTime?: string;
   noIndex?: boolean;
+  tags?: string[];
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
 }
 
 const {
   title = SITE_TITLE,
-  description = 'Personal corner of the internet of Tushar Nikam',
+  description = SITE_DESCRIPTION,
   path,
   ogImage = DEFAULT_OG_IMAGE,
   type = 'website',
   publishedTime,
   noIndex = false,
+  tags = [],
+  jsonLd,
 } = Astro.props;
 
 const canonical = new URL(path, SITE_URL).toString();
 const ogImageUrl = ogImage.startsWith('http') ? ogImage : new URL(ogImage, SITE_URL).toString();
 const fullTitle = title === SITE_TITLE ? title : `${title} — ${SITE_NAME}`;
+const isHome = path === '/';
+
+const personId = `${SITE_URL}/#person`;
+const graph: Record<string, unknown>[] = [];
+if (isHome) {
+  graph.push(
+    {
+      '@type': 'Person',
+      '@id': personId,
+      name: 'Tushar Nikam',
+      alternateName: 'champ96k',
+      url: SITE_URL,
+      image: `${SITE_URL}/tushar-nikam.png`,
+      jobTitle: 'Software Engineer',
+      worksFor: { '@type': 'Organization', name: 'Gojek' },
+      knowsAbout: ['Flutter', 'Android', 'iOS', 'Mobile development', 'Open source'],
+      sameAs: SAME_AS,
+    },
+    {
+      '@type': 'WebSite',
+      '@id': `${SITE_URL}/#website`,
+      url: SITE_URL,
+      name: SITE_NAME,
+      description: SITE_DESCRIPTION,
+      inLanguage: 'en',
+      publisher: { '@id': personId },
+    }
+  );
+} else if (!noIndex) {
+  graph.push({
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
+      ...path
+        .split('/')
+        .filter(Boolean)
+        .map((seg, i, arr) => ({
+          '@type': 'ListItem',
+          position: i + 2,
+          name: i === arr.length - 1 ? title : seg.charAt(0).toUpperCase() + seg.slice(1),
+          item: new URL('/' + arr.slice(0, i + 1).join('/'), SITE_URL).toString(),
+        })),
+    ],
+  });
+}
+if (jsonLd) graph.push(...(Array.isArray(jsonLd) ? jsonLd : [jsonLd]));
+const structured = graph.length ? { '@context': 'https://schema.org', '@graph': graph } : null;
 ---
 
 <title>{fullTitle}</title>
 <meta name="description" content={description} />
 <link rel="canonical" href={canonical} />
+<meta name="author" content="Tushar Nikam" />
+<meta name="keywords" content={tags.length ? tags.join(', ') + ', ' + SITE_NAME : SITE_KEYWORDS} />
+<meta name="theme-color" content="#fcfaf7" />
+{!noIndex && <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />}
+<link rel="me" href="https://github.com/champ96k" />
 
 <!-- Open Graph -->
 <meta property="og:type" content={type} />
+<meta property="og:locale" content="en_US" />
 <meta property="og:site_name" content={SITE_NAME} />
 <meta property="og:title" content={fullTitle} />
 <meta property="og:description" content={description} />
 <meta property="og:url" content={canonical} />
 <meta property="og:image" content={ogImageUrl} />
 <meta property="og:image:alt" content={fullTitle} />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
 
 <!-- Twitter / X -->
 <meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content={TWITTER_HANDLE} />
+<meta name="twitter:creator" content={TWITTER_HANDLE} />
 <meta name="twitter:title" content={fullTitle} />
 <meta name="twitter:description" content={description} />
 <meta name="twitter:image" content={ogImageUrl} />
@@ -48,4 +109,7 @@ const fullTitle = title === SITE_TITLE ? title : `${title} — ${SITE_NAME}`;
 {type === 'article' && publishedTime && (
   <meta property="article:published_time" content={publishedTime} />
 )}
+{type === 'article' && <meta property="article:author" content="Tushar Nikam" />}
+{type === 'article' && tags.map((t) => <meta property="article:tag" content={t} />)}
+{structured && <script type="application/ld+json" is:inline set:html={JSON.stringify(structured)} />}
 {noIndex && <meta name="robots" content="noindex, follow" />}

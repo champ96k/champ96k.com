@@ -12,6 +12,8 @@ interface Props {
   type?: 'website' | 'article';
   publishedTime?: string;
   noIndex?: boolean;
+  tags?: string[];
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
   narrow?: boolean;
 }
 
@@ -23,6 +25,8 @@ const {
   type,
   publishedTime,
   noIndex,
+  tags,
+  jsonLd,
   narrow = false,
 } = Astro.props;
 ---
@@ -43,6 +47,8 @@ const {
       {type}
       {publishedTime}
       {noIndex}
+      {tags}
+      {jsonLd}
     />
   </head>
   <body>

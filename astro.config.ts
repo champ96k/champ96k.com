@@ -6,7 +6,7 @@ import sitemap from '@astrojs/sitemap';
 export default defineConfig({
   site: process.env.SITE_URL ?? 'https://champ96k.com',
   trailingSlash: 'never',
-  integrations: [mdx(), sitemap()],
+  integrations: [mdx(), sitemap({ changefreq: 'weekly', priority: 0.7, lastmod: new Date() })],
   build: {
     assets: '_assets',
     inlineStylesheets: 'auto',

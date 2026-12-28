@@ -18,14 +18,21 @@ const { post } = Astro.props;
 const { Content } = await render(post);
 const dateString = post.data.date.toISOString().slice(0, 10);
 
+const url = new URL(`/writing/${post.id}`, Astro.site).toString();
 const jsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'Article',
+  '@type': 'BlogPosting',
+  '@id': `${url}#article`,
   headline: post.data.title,
   description: post.data.description,
   datePublished: post.data.date.toISOString(),
-  author: { '@type': 'Person', name: 'Tushar Nikam' },
-  url: new URL(`/writing/${post.id}`, Astro.site).toString(),
+  dateModified: post.data.date.toISOString(),
+  keywords: post.data.tags.join(', '),
+  image: new URL('/og-default.png', Astro.site).toString(),
+  inLanguage: 'en',
+  author: { '@type': 'Person', '@id': 'https://champ96k.com/#person', name: 'Tushar Nikam', url: 'https://champ96k.com' },
+  publisher: { '@id': 'https://champ96k.com/#person' },
+  mainEntityOfPage: url,
+  url,
 };
 ---
 
@@ -34,10 +41,11 @@ const jsonLd = {
   description={post.data.description}
   path={`/writing/${post.id}`}
   type="article"
+  tags={post.data.tags}
+  {jsonLd}
   publishedTime={post.data.date.toISOString()}
   narrow
 >
-  <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)} />
 
   <article>
     <header class="article-head">
