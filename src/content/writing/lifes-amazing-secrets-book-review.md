@@ -1,7 +1,7 @@
 ---
 title: "Life's Amazing Secrets: How to Find Balance and Purpose in Your Life - Book review"
 date: 2022-12-25T02:01:58+05:30
-description: "Life's Amazing Secrets: How to Find Balance and Purpose in Your Life - Book review"
+description: "Book review of Life's Amazing Secrets by Gaur Gopal Das: key lessons on finding balance, purpose and happiness, and what I took away as a software engineer."
 tags: [book,review]
 type: Book Review
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Disconnecting from the Digital World"
 date: 2023-10-03T02:01:58+05:30
-description: "Unplugging and Living: My Journey Towards a Social Media Break"
+description: "Why I took a break from social media, what I expected to gain from unplugging, and what disconnecting from the digital world taught me as a software developer."
 tags: [experience,social media]
 type: Personal
 ---

@@ -1,7 +1,7 @@
 ---
 title: "My Experience as a Software Engineer in India's Real Money Gaming Industry"
 date: 2025-06-18T00:00:00+05:30
-description: "Harsh truth about real money industry in india"
+description: "An honest look at working as a software engineer in India's real money gaming industry: the engineering challenges, culture, trade-offs and what I learned."
 tags: [experience, career, industry]
 type: Career
 draft: false

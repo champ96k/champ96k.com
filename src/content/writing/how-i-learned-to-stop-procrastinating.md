@@ -1,7 +1,7 @@
 ---
 title: "How I Learned to Stop Procrastinating, & Love Letting Go"
 date: 2023-11-17T02:01:58+05:30
-description: "The art of letting go."
+description: "How I stopped procrastinating as a developer by letting go of perfectionism and last-minute cramming, and the simple habits that finally worked for me."
 tags: [Procrastinating]
 type: Personal
 ---

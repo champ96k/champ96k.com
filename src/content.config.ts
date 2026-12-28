@@ -105,6 +105,8 @@ const writing = defineCollection({
     type: z.string().default('Notes'),
     draft: z.boolean().optional(),
     cover: z.string().optional(),
+    seoTitle: z.string().optional(),
+    updated: z.coerce.date().optional(),
   }),
 });
 

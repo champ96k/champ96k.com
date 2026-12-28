@@ -16,6 +16,19 @@ export async function getStaticPaths() {
 
 const { post } = Astro.props;
 const { Content } = await render(post);
+const allPosts = (await getCollection('writing')).filter((p) => p.data.draft !== true && p.id !== post.id);
+const related = allPosts
+  .map((p) => ({
+    p,
+    score:
+      p.data.tags.filter((t) => post.data.tags.map((x) => x.toLowerCase()).includes(t.toLowerCase())).length * 2 +
+      (p.data.type === post.data.type ? 1 : 0),
+  }))
+  .sort((a, b) => b.score - a.score || b.p.data.date.getTime() - a.p.data.date.getTime())
+  .slice(0, 3)
+  .map((x) => x.p);
+const words = (post.body ?? '').split(/\s+/).filter(Boolean).length;
+const readMinutes = Math.max(1, Math.round(words / 220));
 const dateString = post.data.date.toISOString().slice(0, 10);
 
 const url = new URL(`/writing/${post.id}`, Astro.site).toString();
@@ -25,7 +38,9 @@ const jsonLd = {
   headline: post.data.title,
   description: post.data.description,
   datePublished: post.data.date.toISOString(),
-  dateModified: post.data.date.toISOString(),
+  dateModified: (post.data.updated ?? post.data.date).toISOString(),
+  wordCount: words,
+  articleSection: post.data.type,
   keywords: post.data.tags.join(', '),
   image: new URL('/og-default.png', Astro.site).toString(),
   inLanguage: 'en',
@@ -37,7 +52,7 @@ const jsonLd = {
 ---
 
 <Base
-  title={post.data.title}
+  title={post.data.seoTitle ?? post.data.title}
   description={post.data.description}
   path={`/writing/${post.id}`}
   type="article"
@@ -54,6 +69,7 @@ const jsonLd = {
       <div class="byline">
         <time class="meta" datetime={dateString}>{formatDate(dateString)}</time>
         <span class="meta">{post.data.type}</span>
+        <span class="meta">{readMinutes} min read</span>
       </div>
       {(post.data.tags ?? []).length > 0 && (
         <div style="margin-top:1rem"><Tags tags={post.data.tags} /></div>
@@ -63,6 +79,18 @@ const jsonLd = {
     <div class="prose">
       <Content />
     </div>
+
+    {related.length > 0 && (
+      <>
+        <hr />
+        <h2>Related articles</h2>
+        <ul>
+          {related.map((r) => (
+            <li><a href={`/writing/${r.id}`}>{r.data.title}</a></li>
+          ))}
+        </ul>
+      </>
+    )}
 
     <hr />
     <p>

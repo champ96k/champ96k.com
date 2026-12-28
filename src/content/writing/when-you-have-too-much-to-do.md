@@ -1,7 +1,7 @@
 ---
 title: "When You Have Too Much to Do"
 date: 2023-11-16T02:01:58+05:30
-description: "You have a to-do list that scrolls on for days. You are managing multiple projects, getting lots of email and messages on different messaging systems, managing finances and personal health habits and so much more."
+description: "Overwhelmed by a to-do list that never ends? Practical ways to prioritise, find focus and get things done when you have too much on your plate."
 tags: [Primer, todo]
 type: Personal
 ---

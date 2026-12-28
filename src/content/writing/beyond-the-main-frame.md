@@ -1,5 +1,6 @@
 ---
 title: "Beyond the Main Frame: Architecture and Implementation of Secure iFrame-to-Native Communication in WebView Mini Apps"
+seoTitle: "Secure iFrame-to-Native Bridge in WebView Mini Apps (Android & iOS)"
 description: >-
   Cross-origin iframes in WebView mini apps cannot touch the native bridge.
   Same-origin policy blocks them. Most teams relay through the main frame.

@@ -1,7 +1,7 @@
 ---
 title: "10 Things Software Developers Should Learn about Learning"
 date: 2023-12-31T02:01:58+05:30
-description: "Learning is necessary for software developers. Change is perpetual"
+description: "Software changes constantly, so developers must keep learning. Here are 10 practical lessons on how to learn new languages, frameworks and skills faster and make them stick."
 tags: [tech,learning,research]
 type: Technical
 ---

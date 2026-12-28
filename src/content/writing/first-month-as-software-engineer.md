@@ -1,7 +1,7 @@
 ---
 title: "Tips for your first month as a software Engineer"
 date: 2022-10-31T02:01:58+05:30
-description: "8 Tips for your first month as a software Engineer"
+description: "8 practical tips for your first month as a software engineer: ask the right questions, learn the codebase, build relationships with your team and make a strong start."
 tags: [experience,job,tips]
 type: Career
 ---

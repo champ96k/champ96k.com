@@ -1,7 +1,7 @@
 ---
 title: "Unmasking Code Smells"
 date: 2023-11-21T02:01:58+05:30
-description: "A Developer's Guide to Identifying and Eliminating Design Weaknesses."
+description: "A developer's guide to code smells: how to spot common design weaknesses in your code, why they matter, and practical ways to refactor and eliminate them."
 tags: [tech,code]
 type: Technical
 ---

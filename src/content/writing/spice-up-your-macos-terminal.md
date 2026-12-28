@@ -1,7 +1,7 @@
 ---
 title: "Spice up your MacOS Terminal"
 date: 2024-09-07T00:00:00+05:30
-description: "Here are some steps to juice up the boring MacOS terminal using iterm2."
+description: "Step-by-step guide to customise the macOS terminal with iTerm2, Homebrew, oh-my-zsh, themes and plugins for a faster, better-looking developer setup."
 tags: [tech, macos, terminal]
 type: Technical
 draft: false
