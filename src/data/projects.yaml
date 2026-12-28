@@ -37,6 +37,7 @@
   date: 2026-10-19
   type: Website
   tags: [TypeScript, Web, Tool]
+  image: /project/drawmesh.png
   url: https://drawmesh.netlify.app/
   github: https://github.com/champ96k/drawmesh
   status: Open Source
@@ -57,6 +58,7 @@
   date: 2026-10-18
   type: Website
   tags: [Web, Tool, Photography]
+  image: /project/posetrace.png
   url: https://posetrace.netlify.app
   status: Live
   overview: >-
@@ -175,7 +177,7 @@
   url: https://contesthub.labs.champ96k.com/
   github: https://github.com/champ96k/contest_hub_website
   status: Live
-  image: /project/contestHub.png
+  image: /project/contest-hub.png
   links:
     - label: Play Store
       url: https://play.google.com/store/apps/details?id=com.champ96k.labs.contesthub
@@ -292,7 +294,7 @@
   url: https://ui-color-picker-50342.web.app/#/
   github: https://github.com/champ96k/ui_color_picker
   status: Open Source
-  image: "/project/UI Color Picker.png"
+  image: /project/ui-color-picker.png
   overview: >-
     Picking a colour palette should take seconds, not a tour through five
     different tools. UI Color Picker is a small utility for grabbing colours and
