@@ -1,9 +1,9 @@
 {
   "_meta": {
-    "synced_at": "2026-08-15T17:28:52.904Z",
+    "synced_at": "2026-12-28T23:42:47.514Z",
     "source": "https://github.com/champ96k",
     "user": "champ96k",
-    "count": 111
+    "count": 114
   },
   "repositories": [
     {
@@ -12,7 +12,7 @@
       "description": null,
       "language": "TypeScript",
       "topics": [],
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "url": "https://github.com/champ96k/15-agu-1947-archive",
       "homepage": "https://15aug1947.netlify.app",
@@ -20,7 +20,7 @@
       "fork": false,
       "archived": false,
       "created_at": "2026-08-14T18:33:03Z",
-      "updated_at": "2026-08-15T14:20:20Z",
+      "updated_at": "2026-10-20T09:53:29Z",
       "pushed_at": "2026-08-14T18:33:57Z"
     },
     {
@@ -38,7 +38,7 @@
         "voice-calling-application"
       ],
       "stars": 31,
-      "forks": 11,
+      "forks": 9,
       "url": "https://github.com/champ96k/agora-voice-calling",
       "homepage": "",
       "license": null,
@@ -136,7 +136,7 @@
       "archived": false,
       "created_at": "2026-05-27T18:16:33Z",
       "updated_at": "2026-05-27T18:16:33Z",
-      "pushed_at": "2026-05-27T18:17:23Z"
+      "pushed_at": "2026-11-23T22:39:08Z"
     },
     {
       "name": "blogs",
@@ -288,30 +288,25 @@
       "pushed_at": "2024-01-15T08:05:30Z"
     },
     {
-      "name": "champ96k.github.io",
-      "full_name": "champ96k/champ96k.github.io",
-      "description": "portfolio website using Flutter",
-      "language": null,
+      "name": "champ96k.com",
+      "full_name": "champ96k/champ96k.com",
+      "description": "portfolio website",
+      "language": "Astro",
       "topics": [
-        "dart",
-        "flutter",
-        "flutter-apps",
-        "flutter-example",
-        "flutterweb",
         "github",
         "opensource",
         "portfolio-website"
       ],
-      "stars": 134,
-      "forks": 32,
-      "url": "https://github.com/champ96k/champ96k.github.io",
-      "homepage": "https://champ96k.github.io",
+      "stars": 132,
+      "forks": 31,
+      "url": "https://github.com/champ96k/champ96k.com",
+      "homepage": "https://champ96k.com",
       "license": null,
       "fork": false,
       "archived": false,
       "created_at": "2020-07-07T20:27:51Z",
-      "updated_at": "2026-08-15T11:56:01Z",
-      "pushed_at": "2026-08-15T11:55:52Z"
+      "updated_at": "2026-10-20T09:50:08Z",
+      "pushed_at": "2026-12-16T18:14:54Z"
     },
     {
       "name": "champ96k_labs_website",
@@ -319,7 +314,7 @@
       "description": null,
       "language": "TypeScript",
       "topics": [],
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "url": "https://github.com/champ96k/champ96k_labs_website",
       "homepage": "https://labs.champ96k.com",
@@ -327,7 +322,7 @@
       "fork": false,
       "archived": false,
       "created_at": "2026-01-22T20:03:17Z",
-      "updated_at": "2026-05-28T09:38:27Z",
+      "updated_at": "2026-10-20T09:55:23Z",
       "pushed_at": "2026-01-24T23:59:30Z"
     },
     {
@@ -421,7 +416,7 @@
       "description": null,
       "language": "JavaScript",
       "topics": [],
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "url": "https://github.com/champ96k/contest_hub_website",
       "homepage": "https://contesthub.labs.champ96k.com",
@@ -429,7 +424,7 @@
       "fork": false,
       "archived": false,
       "created_at": "2026-01-23T12:14:58Z",
-      "updated_at": "2026-05-28T09:38:44Z",
+      "updated_at": "2026-10-20T09:55:21Z",
       "pushed_at": "2026-01-26T10:11:55Z"
     },
     {
@@ -560,8 +555,8 @@
       "fork": false,
       "archived": false,
       "created_at": "2020-05-22T18:25:24Z",
-      "updated_at": "2026-05-28T09:47:26Z",
-      "pushed_at": "2025-02-03T21:38:06Z"
+      "updated_at": "2026-10-22T18:42:34Z",
+      "pushed_at": "2026-10-22T18:42:30Z"
     },
     {
       "name": "decentralized-exchange",
@@ -1460,6 +1455,7 @@
       "updated_at": "2023-03-04T07:57:13Z",
       "pushed_at": "2021-10-21T12:33:41Z"
     },
+
     {
       "name": "Login-Form",
       "full_name": "champ96k/Login-Form",
@@ -1625,7 +1621,7 @@
       "description": null,
       "language": "TypeScript",
       "topics": [],
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "url": "https://github.com/champ96k/peak-fit-elevate",
       "homepage": "http://peakfit.champ96k.com",
@@ -1633,7 +1629,7 @@
       "fork": false,
       "archived": false,
       "created_at": "2026-05-17T18:47:03Z",
-      "updated_at": "2026-07-11T09:44:26Z",
+      "updated_at": "2026-10-20T09:55:03Z",
       "pushed_at": "2026-07-11T09:44:19Z"
     },
     {
@@ -1740,7 +1736,7 @@
         "local-database",
         "localstorage"
       ],
-      "stars": 34,
+      "stars": 32,
       "forks": 4,
       "url": "https://github.com/champ96k/quanta_db",
       "homepage": "https://quantadb.netlify.app/",
@@ -1748,7 +1744,7 @@
       "fork": false,
       "archived": false,
       "created_at": "2025-05-17T10:55:43Z",
-      "updated_at": "2026-05-19T10:11:59Z",
+      "updated_at": "2026-11-28T11:50:22Z",
       "pushed_at": "2025-07-31T20:08:45Z"
     },
     {
@@ -1883,7 +1879,7 @@
       "fork": false,
       "archived": false,
       "created_at": "2026-03-19T15:47:23Z",
-      "updated_at": "2026-05-28T09:40:19Z",
+      "updated_at": "2026-10-20T09:55:18Z",
       "pushed_at": "2026-03-19T17:12:44Z"
     },
     {

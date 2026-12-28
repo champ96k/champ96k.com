@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "synced_at": "2026-08-15T17:28:52.903Z",
+    "synced_at": "2026-12-28T23:42:47.512Z",
     "source": "https://github.com/champ96k",
     "user": "champ96k",
     "counts": {
-      "repositories": 111,
+      "repositories": 114,
       "contributions": 35
     }
   },
@@ -15,7 +15,7 @@
       "description": null,
       "language": "TypeScript",
       "topics": [],
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "url": "https://github.com/champ96k/15-agu-1947-archive",
       "homepage": "https://15aug1947.netlify.app",
@@ -23,7 +23,7 @@
       "fork": false,
       "archived": false,
       "created_at": "2026-08-14T18:33:03Z",
-      "updated_at": "2026-08-15T14:20:20Z",
+      "updated_at": "2026-10-20T09:53:29Z",
       "pushed_at": "2026-08-14T18:33:57Z"
     },
     {
@@ -41,7 +41,7 @@
         "voice-calling-application"
       ],
       "stars": 31,
-      "forks": 11,
+      "forks": 9,
       "url": "https://github.com/champ96k/agora-voice-calling",
       "homepage": "",
       "license": null,
@@ -139,7 +139,7 @@
       "archived": false,
       "created_at": "2026-05-27T18:16:33Z",
       "updated_at": "2026-05-27T18:16:33Z",
-      "pushed_at": "2026-05-27T18:17:23Z"
+      "pushed_at": "2026-11-23T22:39:08Z"
     },
     {
       "name": "blogs",
@@ -291,30 +291,25 @@
       "pushed_at": "2024-01-15T08:05:30Z"
     },
     {
-      "name": "champ96k.github.io",
-      "full_name": "champ96k/champ96k.github.io",
-      "description": "portfolio website using Flutter",
-      "language": null,
+      "name": "champ96k.com",
+      "full_name": "champ96k/champ96k.com",
+      "description": "portfolio website",
+      "language": "Astro",
       "topics": [
-        "dart",
-        "flutter",
-        "flutter-apps",
-        "flutter-example",
-        "flutterweb",
         "github",
         "opensource",
         "portfolio-website"
       ],
-      "stars": 134,
-      "forks": 32,
-      "url": "https://github.com/champ96k/champ96k.github.io",
-      "homepage": "https://champ96k.github.io",
+      "stars": 132,
+      "forks": 31,
+      "url": "https://github.com/champ96k/champ96k.com",
+      "homepage": "https://champ96k.com",
       "license": null,
       "fork": false,
       "archived": false,
       "created_at": "2020-07-07T20:27:51Z",
-      "updated_at": "2026-08-15T11:56:01Z",
-      "pushed_at": "2026-08-15T11:55:52Z"
+      "updated_at": "2026-10-20T09:50:08Z",
+      "pushed_at": "2026-12-16T18:14:54Z"
     },
     {
       "name": "champ96k_labs_website",
@@ -322,7 +317,7 @@
       "description": null,
       "language": "TypeScript",
       "topics": [],
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "url": "https://github.com/champ96k/champ96k_labs_website",
       "homepage": "https://labs.champ96k.com",
@@ -330,7 +325,7 @@
       "fork": false,
       "archived": false,
       "created_at": "2026-01-22T20:03:17Z",
-      "updated_at": "2026-05-28T09:38:27Z",
+      "updated_at": "2026-10-20T09:55:23Z",
       "pushed_at": "2026-01-24T23:59:30Z"
     },
     {
@@ -424,7 +419,7 @@
       "description": null,
       "language": "JavaScript",
       "topics": [],
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "url": "https://github.com/champ96k/contest_hub_website",
       "homepage": "https://contesthub.labs.champ96k.com",
@@ -432,7 +427,7 @@
       "fork": false,
       "archived": false,
       "created_at": "2026-01-23T12:14:58Z",
-      "updated_at": "2026-05-28T09:38:44Z",
+      "updated_at": "2026-10-20T09:55:21Z",
       "pushed_at": "2026-01-26T10:11:55Z"
     },
     {
@@ -563,8 +558,8 @@
       "fork": false,
       "archived": false,
       "created_at": "2020-05-22T18:25:24Z",
-      "updated_at": "2026-05-28T09:47:26Z",
-      "pushed_at": "2025-02-03T21:38:06Z"
+      "updated_at": "2026-10-22T18:42:34Z",
+      "pushed_at": "2026-10-22T18:42:30Z"
     },
     {
       "name": "decentralized-exchange",
@@ -1628,7 +1623,7 @@
       "description": null,
       "language": "TypeScript",
       "topics": [],
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "url": "https://github.com/champ96k/peak-fit-elevate",
       "homepage": "http://peakfit.champ96k.com",
@@ -1636,7 +1631,7 @@
       "fork": false,
       "archived": false,
       "created_at": "2026-05-17T18:47:03Z",
-      "updated_at": "2026-07-11T09:44:26Z",
+      "updated_at": "2026-10-20T09:55:03Z",
       "pushed_at": "2026-07-11T09:44:19Z"
     },
     {
@@ -1743,7 +1738,7 @@
         "local-database",
         "localstorage"
       ],
-      "stars": 34,
+      "stars": 32,
       "forks": 4,
       "url": "https://github.com/champ96k/quanta_db",
       "homepage": "https://quantadb.netlify.app/",
@@ -1751,7 +1746,7 @@
       "fork": false,
       "archived": false,
       "created_at": "2025-05-17T10:55:43Z",
-      "updated_at": "2026-05-19T10:11:59Z",
+      "updated_at": "2026-11-28T11:50:22Z",
       "pushed_at": "2025-07-31T20:08:45Z"
     },
     {
@@ -1886,7 +1881,7 @@
       "fork": false,
       "archived": false,
       "created_at": "2026-03-19T15:47:23Z",
-      "updated_at": "2026-05-28T09:40:19Z",
+      "updated_at": "2026-10-20T09:55:18Z",
       "pushed_at": "2026-03-19T17:12:44Z"
     },
     {
@@ -2079,10 +2074,10 @@
       "type": "Pull Request",
       "number": 18317,
       "title": "fix(firebase_messaging): migrate example iOS project from ObjC to Swift",
-      "state": "Open",
-      "date": "2026-05-27",
+      "state": "Closed",
+      "date": "2026-09-29",
       "url": "https://github.com/firebase/flutterfire/pull/18317",
-      "stars": 9243,
+      "stars": 9286,
       "language": "Dart",
       "repoDescription": "🔥 A collection of Firebase plugins for Flutter apps."
     },
@@ -2092,13 +2087,13 @@
       "repositoryUrl": "https://github.com/felangel/bloc",
       "type": "Pull Request",
       "number": 4819,
-      "title": "docs: clarify per-handler event transformer semantics (#3248)",
-      "state": "Open",
-      "date": "2026-05-27",
+      "title": "docs: clarify per-handler event transformer semantics",
+      "state": "Merged",
+      "date": "2026-11-23",
       "url": "https://github.com/felangel/bloc/pull/4819",
-      "stars": 12481,
+      "stars": 12496,
       "language": "Dart",
-      "repoDescription": "A predictable state management library that helps implement the BLoC design pattern"
+      "repoDescription": "A predictable state management library for Dart"
     },
     {
       "id": "The-static-startup-flutter_walkthrough_screen-2",
@@ -2124,7 +2119,7 @@
       "state": "Closed",
       "date": "2022-09-19",
       "url": "https://github.com/juicycleff/flutter-unity-view-widget/pull/682",
-      "stars": 2306,
+      "stars": 2301,
       "language": "Dart",
       "repoDescription": "Embeddable unity game engine view for Flutter. Advance demo here https://github.com/juicycleff/flutter-unity-arkit-demo"
     },
@@ -2138,7 +2133,7 @@
       "state": "Closed",
       "date": "2022-08-31",
       "url": "https://github.com/juicycleff/flutter-unity-view-widget/pull/681",
-      "stars": 2306,
+      "stars": 2301,
       "language": "Dart",
       "repoDescription": "Embeddable unity game engine view for Flutter. Advance demo here https://github.com/juicycleff/flutter-unity-arkit-demo"
     },
@@ -2166,7 +2161,7 @@
       "state": "Open",
       "date": "2021-01-06",
       "url": "https://github.com/WorldHealthOrganization/app/pull/1912",
-      "stars": 2116,
+      "stars": 2109,
       "language": "Dart",
       "repoDescription": "COVID-19 App"
     },
@@ -2180,7 +2175,7 @@
       "state": "Merged",
       "date": "2020-12-31",
       "url": "https://github.com/WorldHealthOrganization/app/pull/1906",
-      "stars": 2116,
+      "stars": 2109,
       "language": "Dart",
       "repoDescription": "COVID-19 App"
     },
@@ -2236,7 +2231,7 @@
       "state": "Open",
       "date": "2020-09-23",
       "url": "https://github.com/vinitshahdeo/inspirational-quotes/pull/823",
-      "stars": 340,
+      "stars": 339,
       "language": "JavaScript",
       "repoDescription": ":bulb: A simple NPM Package which returns random Inspirational Quotes. Get your daily quote and stay motivated! :v: :cherry_blossom:"
     },
@@ -2292,7 +2287,7 @@
       "state": "Closed",
       "date": "2024-05-27",
       "url": "https://github.com/flame-engine/flame/issues/3091",
-      "stars": 10723,
+      "stars": 10852,
       "language": "Dart",
       "repoDescription": "A Flutter based game engine."
     },
@@ -2306,7 +2301,7 @@
       "state": "Open",
       "date": "2023-11-29",
       "url": "https://github.com/filiph/tictactoe/issues/17",
-      "stars": 433,
+      "stars": 432,
       "language": "Dart",
       "repoDescription": null
     },
@@ -2320,7 +2315,7 @@
       "state": "Closed",
       "date": "2023-09-26",
       "url": "https://github.com/Baseflow/flutter_cached_network_image/issues/869",
-      "stars": 2585,
+      "stars": 2597,
       "language": "Dart",
       "repoDescription": "Download, cache and show images in a flutter app"
     },
@@ -2334,7 +2329,7 @@
       "state": "Closed",
       "date": "2023-08-22",
       "url": "https://github.com/firebase/firebase-tools/issues/6276",
-      "stars": 4454,
+      "stars": 4511,
       "language": "TypeScript",
       "repoDescription": "The Firebase Command Line Tools"
     },
@@ -2362,7 +2357,7 @@
       "state": "Closed",
       "date": "2023-08-18",
       "url": "https://github.com/google/nomulus/issues/2041",
-      "stars": 1805,
+      "stars": 1826,
       "language": "Java",
       "repoDescription": "Top-level domain name registry service on Google Cloud Platform"
     },
@@ -2432,7 +2427,7 @@
       "state": "Closed",
       "date": "2021-05-22",
       "url": "https://github.com/adar2378/pin_code_fields/issues/161",
-      "stars": 794,
+      "stars": 795,
       "language": "Dart",
       "repoDescription": "A flutter package which will help you to generate pin code fields with beautiful design and animations. Can be useful for OTP or pin code inputs 🤓🤓"
     },
@@ -2530,7 +2525,7 @@
       "state": "Open",
       "date": "2020-09-23",
       "url": "https://github.com/vinitshahdeo/inspirational-quotes/issues/822",
-      "stars": 340,
+      "stars": 339,
       "language": "JavaScript",
       "repoDescription": ":bulb: A simple NPM Package which returns random Inspirational Quotes. Get your daily quote and stay motivated! :v: :cherry_blossom:"
     },
@@ -2544,7 +2539,7 @@
       "state": "Open",
       "date": "2020-09-01",
       "url": "https://github.com/HakinCodes/CodeAsylums-App/issues/47",
-      "stars": 12,
+      "stars": 13,
       "language": "Java",
       "repoDescription": "Create a hybrid app for CodeAsylums community website  in flutter or react native from scratch."
     },
@@ -2558,7 +2553,7 @@
       "state": "Open",
       "date": "2020-08-16",
       "url": "https://github.com/HakinCodes/CodeAsylums-App/issues/15",
-      "stars": 12,
+      "stars": 13,
       "language": "Java",
       "repoDescription": "Create a hybrid app for CodeAsylums community website  in flutter or react native from scratch."
     }

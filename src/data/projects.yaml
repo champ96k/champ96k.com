@@ -9,6 +9,26 @@
 # `date` is the date the project was created (its repo's creation date), so the
 # timeline reflects when the work started.
 
+- id: lumio
+  title: Lumio for YouTube
+  description: >-
+    A Chrome extension that turns YouTube into a cinematic, streaming-style
+    home and watch page, with shelves, a library, search and an optional Human mode.
+  date: 2026-12-29
+  type: Extension
+  tags: [JavaScript, Chrome Extension, Web]
+  image: /project/lumio.png
+  url: https://lumio-ui.netlify.app/
+  github: https://github.com/champ96k/youtubeflix-extension
+  status: Live
+  technologies: [JavaScript, Chrome Extension (Manifest V3), CSS]
+  overview: >-
+    Lumio reshapes YouTube into something that feels like a streaming service:
+    a cinematic home page with shelves, a personal library, faster search, and
+    a calmer watch page. An optional Human mode tones down the algorithmic
+    noise. It runs entirely in the browser as a Manifest V3 content-script
+    extension, needs only the storage permission, and collects no data.
+
 - id: drawmesh
   title: DrawMesh
   description: >-
