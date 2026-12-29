@@ -612,6 +612,24 @@ hr {
     margin-left: 0;
   }
 
+  .overlapping-more {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 1.45rem;
+    height: 1.45rem;
+    padding: 0 0.3rem;
+    margin-left: -0.45rem;
+    border-radius: 999px;
+    border: 2px solid var(--bg);
+    background: var(--bg-sunken);
+    color: var(--muted);
+    font-size: 0.68rem;
+    font-weight: 600;
+    line-height: 1;
+    flex-shrink: 0;
+  }
+
   .mobile-summary-intro {
     display: flex;
     gap: 1rem;

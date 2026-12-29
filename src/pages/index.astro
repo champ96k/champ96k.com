@@ -25,7 +25,9 @@ const projectsAll = (await getCollection('projects')).map(
 );
 const topProjects = projectsAll
   .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
-  .slice(0, 3);
+  .filter((p: any) => p.image);
+
+const MAX_LOGOS = 10;
 
 // Unique companies for mobile summary
 const careerAll = (await getCollection('career')).map(
@@ -37,6 +39,11 @@ const uniqueCompanies = careerAll.filter((c) => {
   seenCompanies.add(c.company);
   return true;
 });
+
+const shownProjects = topProjects.slice(0, MAX_LOGOS);
+const extraProjects = topProjects.length - shownProjects.length;
+const shownCompanies = uniqueCompanies.filter((c: any) => c.image).slice(0, MAX_LOGOS);
+const extraCompanies = uniqueCompanies.filter((c: any) => c.image).length - shownCompanies.length;
 
 const avatar = profile?.image ?? '/avatar.svg';
 const title = SITE_TITLE;
@@ -96,10 +103,11 @@ const ICONS: Record<string, string> = {
         Currently I'm working on my{' '}
         <span class="summary-cluster">
           <a href="/projects">ideas<svg class="arrow-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg></a>
-          <span class="inline-logos">
-            {topProjects.map((p: any) => (
-              <img class="inline-logo" src={p.image} alt={p.title} width="24" height="24" loading="lazy" />
+          <span class="overlapping-logos">
+            {shownProjects.map((p: any) => (
+              <img class="overlapping-logo" src={p.image} alt={p.title} title={p.title} width="28" height="28" loading="lazy" />
             ))}
+            {extraProjects > 0 && <span class="overlapping-more" aria-label={`and ${extraProjects} more`}>+{extraProjects}</span>}
           </span>
         </span>
       </li>
@@ -108,9 +116,10 @@ const ICONS: Record<string, string> = {
         <span class="summary-cluster">
           <a href="/about">work<svg class="arrow-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg></a>
           <span class="overlapping-logos">
-            {uniqueCompanies.map((c: any) => (
-              <img class="overlapping-logo" src={c.image} alt={c.company} width="28" height="28" loading="lazy" />
+            {shownCompanies.map((c: any) => (
+              <img class="overlapping-logo" src={c.image} alt={c.company} title={c.company} width="28" height="28" loading="lazy" />
             ))}
+            {extraCompanies > 0 && <span class="overlapping-more" aria-label={`and ${extraCompanies} more`}>+{extraCompanies}</span>}
           </span>
         </span>
       </li>
