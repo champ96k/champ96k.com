@@ -9,6 +9,35 @@
 # `date` is the date the project was created (its repo's creation date), so the
 # timeline reflects when the work started.
 
+- id: loopmind
+  title: Loopmind
+  description: >-
+    Procedural memory for coding agents. It remembers the fixes that already
+    passed a check and hands them to the next session.
+  date: 2026-12-27
+  type: Library
+  tags: [TypeScript, AI, CLI, Tool]
+  image: /project/loopmind.png
+  url: https://loopmind-io.netlify.app/
+  status: Live
+  links:
+    - label: npm
+      url: https://www.npmjs.com/package/loopmind
+  technologies: [TypeScript, Node.js, SQLite (FTS5), MCP]
+  overview: >-
+    Every new agent session starts without knowing your project, so it searches
+    for the same files and re-learns the same things. Loopmind records sessions
+    from Claude Code, OpenCode, Codex and Cursor, keeps only the tasks where a
+    test, build, lint or typecheck passed afterwards, and turns them into small
+    memories the next session can use. A memory stops being used when the code
+    it points to changes. Everything stays on your machine: no account, server
+    or telemetry, and secrets are redacted before anything is written.
+  what_i_built:
+    - A CLI (npm install -g loopmind) that connects each agent through hooks or a plugin
+    - Verified memories that are written into AGENTS.md or CLAUDE.md, or handed to the agent mid-run
+    - A local dashboard showing tasks, memories and savings, plus an optional MCP server
+    - A measured result on one task class, with 44% lower median context at an unchanged pass rate
+
 - id: lumio
   title: Lumio for YouTube
   description: >-
